@@ -55,8 +55,8 @@ mkdir -p /opt/campusfix
 if command -v unzip >/dev/null 2>&1; then unzip -q /tmp/campusfix.zip -d /opt/campusfix; else python3 -c "import zipfile; zipfile.ZipFile('/tmp/campusfix.zip').extractall('/opt/campusfix')"; fi
 
 cd /opt/campusfix
-export DATABASE_URL="postgresql+psycopg://campusfix:Campusfix123!@__RDS_HOST__:5432/campusfix"
-export JWT_SECRET=cf-cloud-jwt-9f2e4b7a1c8d0e6f4a2b8c1d5e7f3a9b
+export DATABASE_URL="postgresql+psycopg://campusfix:__RDS_PASSWORD__@__RDS_HOST__:5432/campusfix"
+export JWT_SECRET=__JWT_SECRET__
 export S3_BUCKET=__S3_BUCKET__
 export AWS_REGION=us-east-1
 export SEED_ON_STARTUP=true
