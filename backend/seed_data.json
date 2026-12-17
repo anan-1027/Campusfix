@@ -1,0 +1,2780 @@
+{
+  "exportedAt": "2026-10-01T09:00:00.000Z",
+  "demoAccounts": [
+    {
+      "email": "admin@campusfix.local",
+      "password": "admin123",
+      "role": "ADMIN",
+      "name": "Priya Sharma",
+      "label": "Administrator"
+    },
+    {
+      "email": "manager@campusfix.local",
+      "password": "manager123",
+      "role": "MANAGER",
+      "name": "Rahul Verma",
+      "label": "Department Manager",
+      "department": "IT Department"
+    },
+    {
+      "email": "technician@campusfix.local",
+      "password": "tech123",
+      "role": "TECHNICIAN",
+      "name": "Amit Patel",
+      "label": "Technician",
+      "department": "IT Department"
+    },
+    {
+      "email": "student@campusfix.local",
+      "password": "student123",
+      "role": "USER",
+      "name": "Sneha Iyer",
+      "label": "Student / Faculty / Staff",
+      "department": "IT Department",
+      "userType": "STUDENT"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-00001",
+      "name": "Priya Sharma",
+      "email": "admin@campusfix.local",
+      "role": "ADMIN",
+      "userType": "ADMIN",
+      "department": "Administration",
+      "departmentId": "DEP-007",
+      "status": "ACTIVE",
+      "phone": "+91 98200 11111",
+      "createdAt": "2025-01-05",
+      "lastActive": "2026-09-28T08:30:00"
+    },
+    {
+      "id": "USR-00002",
+      "name": "Rahul Verma",
+      "email": "manager@campusfix.local",
+      "role": "MANAGER",
+      "userType": "MANAGER",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "status": "ACTIVE",
+      "phone": "+91 98200 22222",
+      "createdAt": "2025-01-10",
+      "lastActive": "2026-09-28T07:45:00"
+    },
+    {
+      "id": "USR-00003",
+      "name": "Amit Patel",
+      "email": "technician@campusfix.local",
+      "role": "TECHNICIAN",
+      "userType": "TECHNICIAN",
+      "department": "IT Department",
+      "departmentId": "DEP-001",
+      "status": "ACTIVE",
+      "phone": "+91 98200 33333",
+      "createdAt": "2025-01-14",
+      "lastActive": "2026-09-27T17:20:00",
+      "skills": [
+        "Projector",
+        "Network",
+        "Computer"
+      ]
+    },
+    {
+      "id": "USR-00004",
+      "name": "Sneha Iyer",
+      "email": "student@campusfix.local",
+      "role": "USER",
+      "userType": "STUDENT",
+      "department": "IT Department",
+      "departmentId": "DEP-001",
+      "status": "ACTIVE",
+      "phone": "+91 98200 44444",
+      "createdAt": "2025-07-21",
+      "lastActive": "2026-09-28T09:10:00"
+    },
+    {
+      "id": "USR-00005",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@campusfix.local",
+      "role": "TECHNICIAN",
+      "userType": "TECHNICIAN",
+      "department": "Computer Science",
+      "departmentId": "DEP-002",
+      "status": "ACTIVE",
+      "phone": "+91 98200 55555",
+      "createdAt": "2025-02-01",
+      "lastActive": "2026-09-26T14:05:00",
+      "skills": [
+        "Computer",
+        "Printer"
+      ]
+    },
+    {
+      "id": "USR-00006",
+      "name": "Neha Gupta",
+      "email": "neha.gupta@campusfix.local",
+      "role": "TECHNICIAN",
+      "userType": "TECHNICIAN",
+      "department": "Electronics & Communication",
+      "departmentId": "DEP-003",
+      "status": "ACTIVE",
+      "phone": "+91 98200 66666",
+      "createdAt": "2025-02-03",
+      "lastActive": "2026-09-27T11:40:00",
+      "skills": [
+        "Air Conditioner",
+        "Electrical"
+      ]
+    },
+    {
+      "id": "USR-00007",
+      "name": "Arjun Reddy",
+      "email": "arjun.reddy@campusfix.local",
+      "role": "MANAGER",
+      "userType": "MANAGER",
+      "department": "Computer Science",
+      "departmentId": "DEP-002",
+      "status": "ACTIVE",
+      "phone": "+91 98200 77777",
+      "createdAt": "2025-01-18",
+      "lastActive": "2026-09-27T16:00:00"
+    },
+    {
+      "id": "USR-00008",
+      "name": "Kavya Nair",
+      "email": "kavya.nair@campusfix.local",
+      "role": "USER",
+      "userType": "FACULTY",
+      "department": "Computer Science",
+      "departmentId": "DEP-002",
+      "status": "ACTIVE",
+      "phone": "+91 98200 88888",
+      "createdAt": "2025-03-04",
+      "lastActive": "2026-09-26T10:15:00"
+    },
+    {
+      "id": "USR-00009",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@campusfix.local",
+      "role": "USER",
+      "userType": "STUDENT",
+      "department": "Electronics & Communication",
+      "departmentId": "DEP-003",
+      "status": "ACTIVE",
+      "phone": "+91 98200 99999",
+      "createdAt": "2025-07-25",
+      "lastActive": "2026-09-28T08:02:00"
+    },
+    {
+      "id": "USR-00010",
+      "name": "Ananya Das",
+      "email": "ananya.das@campusfix.local",
+      "role": "USER",
+      "userType": "STAFF",
+      "department": "Central Library",
+      "departmentId": "DEP-006",
+      "status": "ACTIVE",
+      "phone": "+91 98201 10101",
+      "createdAt": "2025-04-12",
+      "lastActive": "2026-09-25T13:35:00"
+    },
+    {
+      "id": "USR-00011",
+      "name": "Imran Khan",
+      "email": "imran.khan@campusfix.local",
+      "role": "USER",
+      "userType": "STUDENT",
+      "department": "Mechanical Engineering",
+      "departmentId": "DEP-004",
+      "status": "INACTIVE",
+      "phone": "+91 98201 20202",
+      "createdAt": "2025-07-30",
+      "lastActive": "2026-06-14T09:50:00"
+    },
+    {
+      "id": "USR-00012",
+      "name": "Sanjay Rao",
+      "email": "sanjay.rao@campusfix.local",
+      "role": "TECHNICIAN",
+      "userType": "TECHNICIAN",
+      "department": "Mechanical Engineering",
+      "departmentId": "DEP-004",
+      "status": "ACTIVE",
+      "phone": "+91 98201 30303",
+      "createdAt": "2025-02-20",
+      "lastActive": "2026-09-24T15:25:00",
+      "skills": [
+        "Fan",
+        "Furniture",
+        "Plumbing"
+      ]
+    },
+    {
+      "id": "USR-00013",
+      "name": "Meera Joshi",
+      "email": "meera.joshi@campusfix.local",
+      "role": "MANAGER",
+      "userType": "MANAGER",
+      "department": "Central Library",
+      "departmentId": "DEP-006",
+      "status": "ACTIVE",
+      "phone": "+91 98201 40404",
+      "createdAt": "2025-02-08",
+      "lastActive": "2026-09-26T12:12:00"
+    },
+    {
+      "id": "USR-00014",
+      "name": "Deepak Kumar",
+      "email": "deepak.kumar@campusfix.local",
+      "role": "USER",
+      "userType": "FACULTY",
+      "department": "IT Department",
+      "departmentId": "DEP-001",
+      "status": "ACTIVE",
+      "phone": "+91 98201 50505",
+      "createdAt": "2025-01-28",
+      "lastActive": "2026-09-27T18:44:00"
+    },
+    {
+      "id": "USR-00015",
+      "name": "Farhan Ali",
+      "email": "farhan.ali@campusfix.local",
+      "role": "USER",
+      "userType": "STUDENT",
+      "department": "Civil Engineering",
+      "departmentId": "DEP-005",
+      "status": "ACTIVE",
+      "phone": "+91 98201 60606",
+      "createdAt": "2025-08-01",
+      "lastActive": "2026-09-28T07:20:00"
+    },
+    {
+      "id": "USR-00016",
+      "name": "Lakshmi Menon",
+      "email": "lakshmi.menon@campusfix.local",
+      "role": "ADMIN",
+      "userType": "ADMIN",
+      "department": "Administration",
+      "departmentId": "DEP-007",
+      "status": "INACTIVE",
+      "phone": "+91 98201 70707",
+      "createdAt": "2025-01-06",
+      "lastActive": "2026-04-02T11:05:00"
+    },
+    {
+      "id": "USR-00017",
+      "name": "Floor 1 In-Charge",
+      "email": "incharge1@campusfix.local",
+      "role": "MANAGER",
+      "userType": "STAFF",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "lastActive": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "USR-00018",
+      "name": "Floor 2 In-Charge",
+      "email": "incharge2@campusfix.local",
+      "role": "MANAGER",
+      "userType": "STAFF",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "lastActive": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "USR-00019",
+      "name": "Floor 3 In-Charge",
+      "email": "incharge3@campusfix.local",
+      "role": "MANAGER",
+      "userType": "STAFF",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "lastActive": "2026-10-01T09:00:00.000Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEP-001",
+      "name": "IT Department",
+      "code": "IT",
+      "description": "Information Technology infrastructure, lab equipment and network support.",
+      "technicians": 4,
+      "complaints": 58,
+      "status": "ACTIVE",
+      "createdAt": "2025-01-12"
+    },
+    {
+      "id": "DEP-002",
+      "name": "Computer Science",
+      "code": "CSE",
+      "description": "Department of Computer Science and Engineering.",
+      "technicians": 3,
+      "complaints": 47,
+      "status": "ACTIVE",
+      "createdAt": "2025-01-12"
+    },
+    {
+      "id": "DEP-003",
+      "name": "Electronics & Communication",
+      "code": "ECE",
+      "description": "Electronics and Communication Engineering labs and classrooms.",
+      "technicians": 3,
+      "complaints": 36,
+      "status": "ACTIVE",
+      "createdAt": "2025-01-15"
+    },
+    {
+      "id": "DEP-004",
+      "name": "Mechanical Engineering",
+      "code": "MECH",
+      "description": "Mechanical Engineering workshops and laboratories.",
+      "technicians": 2,
+      "complaints": 29,
+      "status": "ACTIVE",
+      "createdAt": "2025-01-15"
+    },
+    {
+      "id": "DEP-005",
+      "name": "Civil Engineering",
+      "code": "CIVIL",
+      "description": "Civil Engineering drawing halls and testing labs.",
+      "technicians": 2,
+      "complaints": 21,
+      "status": "ACTIVE",
+      "createdAt": "2025-01-20"
+    },
+    {
+      "id": "DEP-006",
+      "name": "Central Library",
+      "code": "LIB",
+      "description": "Central library reading halls, digital section and circulation desk.",
+      "technicians": 2,
+      "complaints": 18,
+      "status": "ACTIVE",
+      "createdAt": "2025-02-02"
+    },
+    {
+      "id": "DEP-007",
+      "name": "Administration",
+      "code": "ADMIN",
+      "description": "Administrative offices, accounts and registry.",
+      "technicians": 1,
+      "complaints": 12,
+      "status": "ACTIVE",
+      "createdAt": "2025-02-02"
+    },
+    {
+      "id": "DEP-008",
+      "name": "Physics Department",
+      "code": "PHY",
+      "description": "Physics laboratories and lecture theatres.",
+      "technicians": 1,
+      "complaints": 9,
+      "status": "INACTIVE",
+      "createdAt": "2025-03-11"
+    },
+    {
+      "id": "DEP-009",
+      "name": "Facilities",
+      "code": "FAC",
+      "description": "Classroom facilities, furniture and electrical maintenance",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "BLD-001",
+      "name": "CC Block",
+      "code": "CC",
+      "description": "Classroom Complex - floors 1, 2 and 3",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "RM-001",
+      "number": "CC-101",
+      "floor": "1",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-002",
+      "number": "CC-102",
+      "floor": "1",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-003",
+      "number": "CC-103",
+      "floor": "1",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-004",
+      "number": "CC-201",
+      "floor": "2",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-005",
+      "number": "CC-202",
+      "floor": "2",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-006",
+      "number": "CC-203",
+      "floor": "2",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-007",
+      "number": "CC-301",
+      "floor": "3",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-008",
+      "number": "CC-302",
+      "floor": "3",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "RM-009",
+      "number": "CC-303",
+      "floor": "3",
+      "type": "CLASSROOM",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "status": "ACTIVE"
+    }
+  ],
+  "assets": [
+    {
+      "id": "AST-001",
+      "code": "FAN-CC101-01",
+      "name": "Ceiling Fan (CC-101)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-101",
+      "roomId": "RM-001",
+      "description": "Ceiling Fan installed in classroom CC-101 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-002",
+      "code": "FAN-CC101-02",
+      "name": "Ceiling Fan (CC-101)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-101",
+      "roomId": "RM-001",
+      "description": "Ceiling Fan installed in classroom CC-101 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-003",
+      "code": "LIGHT-CC101-01",
+      "name": "LED Light (CC-101)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-101",
+      "roomId": "RM-001",
+      "description": "LED Light installed in classroom CC-101 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-004",
+      "code": "LIGHT-CC101-02",
+      "name": "LED Light (CC-101)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-101",
+      "roomId": "RM-001",
+      "description": "LED Light installed in classroom CC-101 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-005",
+      "code": "PROJ-CC101",
+      "name": "Projector (CC-101)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-101",
+      "roomId": "RM-001",
+      "description": "Projector installed in classroom CC-101 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-006",
+      "code": "CHAIR-CC101",
+      "name": "Classroom Chairs (CC-101)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-101",
+      "roomId": "RM-001",
+      "description": "Classroom Chairs installed in classroom CC-101 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-007",
+      "code": "FAN-CC102-01",
+      "name": "Ceiling Fan (CC-102)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-102",
+      "roomId": "RM-002",
+      "description": "Ceiling Fan installed in classroom CC-102 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-008",
+      "code": "FAN-CC102-02",
+      "name": "Ceiling Fan (CC-102)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-102",
+      "roomId": "RM-002",
+      "description": "Ceiling Fan installed in classroom CC-102 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-009",
+      "code": "LIGHT-CC102-01",
+      "name": "LED Light (CC-102)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-102",
+      "roomId": "RM-002",
+      "description": "LED Light installed in classroom CC-102 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-010",
+      "code": "LIGHT-CC102-02",
+      "name": "LED Light (CC-102)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-102",
+      "roomId": "RM-002",
+      "description": "LED Light installed in classroom CC-102 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-011",
+      "code": "PROJ-CC102",
+      "name": "Projector (CC-102)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-102",
+      "roomId": "RM-002",
+      "description": "Projector installed in classroom CC-102 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-012",
+      "code": "CHAIR-CC102",
+      "name": "Classroom Chairs (CC-102)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-102",
+      "roomId": "RM-002",
+      "description": "Classroom Chairs installed in classroom CC-102 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-013",
+      "code": "FAN-CC103-01",
+      "name": "Ceiling Fan (CC-103)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-103",
+      "roomId": "RM-003",
+      "description": "Ceiling Fan installed in classroom CC-103 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-014",
+      "code": "FAN-CC103-02",
+      "name": "Ceiling Fan (CC-103)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-103",
+      "roomId": "RM-003",
+      "description": "Ceiling Fan installed in classroom CC-103 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-015",
+      "code": "LIGHT-CC103-01",
+      "name": "LED Light (CC-103)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-103",
+      "roomId": "RM-003",
+      "description": "LED Light installed in classroom CC-103 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-016",
+      "code": "LIGHT-CC103-02",
+      "name": "LED Light (CC-103)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-103",
+      "roomId": "RM-003",
+      "description": "LED Light installed in classroom CC-103 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-017",
+      "code": "PROJ-CC103",
+      "name": "Projector (CC-103)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-103",
+      "roomId": "RM-003",
+      "description": "Projector installed in classroom CC-103 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-018",
+      "code": "CHAIR-CC103",
+      "name": "Classroom Chairs (CC-103)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-103",
+      "roomId": "RM-003",
+      "description": "Classroom Chairs installed in classroom CC-103 (Floor 1)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-019",
+      "code": "FAN-CC201-01",
+      "name": "Ceiling Fan (CC-201)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-201",
+      "roomId": "RM-004",
+      "description": "Ceiling Fan installed in classroom CC-201 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-020",
+      "code": "FAN-CC201-02",
+      "name": "Ceiling Fan (CC-201)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-201",
+      "roomId": "RM-004",
+      "description": "Ceiling Fan installed in classroom CC-201 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-021",
+      "code": "LIGHT-CC201-01",
+      "name": "LED Light (CC-201)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-201",
+      "roomId": "RM-004",
+      "description": "LED Light installed in classroom CC-201 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-022",
+      "code": "LIGHT-CC201-02",
+      "name": "LED Light (CC-201)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-201",
+      "roomId": "RM-004",
+      "description": "LED Light installed in classroom CC-201 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-023",
+      "code": "PROJ-CC201",
+      "name": "Projector (CC-201)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-201",
+      "roomId": "RM-004",
+      "description": "Projector installed in classroom CC-201 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-024",
+      "code": "CHAIR-CC201",
+      "name": "Classroom Chairs (CC-201)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-201",
+      "roomId": "RM-004",
+      "description": "Classroom Chairs installed in classroom CC-201 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-025",
+      "code": "FAN-CC202-01",
+      "name": "Ceiling Fan (CC-202)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-202",
+      "roomId": "RM-005",
+      "description": "Ceiling Fan installed in classroom CC-202 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-026",
+      "code": "FAN-CC202-02",
+      "name": "Ceiling Fan (CC-202)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-202",
+      "roomId": "RM-005",
+      "description": "Ceiling Fan installed in classroom CC-202 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-027",
+      "code": "LIGHT-CC202-01",
+      "name": "LED Light (CC-202)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-202",
+      "roomId": "RM-005",
+      "description": "LED Light installed in classroom CC-202 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-028",
+      "code": "LIGHT-CC202-02",
+      "name": "LED Light (CC-202)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-202",
+      "roomId": "RM-005",
+      "description": "LED Light installed in classroom CC-202 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-029",
+      "code": "PROJ-CC202",
+      "name": "Projector (CC-202)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-202",
+      "roomId": "RM-005",
+      "description": "Projector installed in classroom CC-202 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-030",
+      "code": "CHAIR-CC202",
+      "name": "Classroom Chairs (CC-202)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-202",
+      "roomId": "RM-005",
+      "description": "Classroom Chairs installed in classroom CC-202 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-031",
+      "code": "FAN-CC203-01",
+      "name": "Ceiling Fan (CC-203)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-203",
+      "roomId": "RM-006",
+      "description": "Ceiling Fan installed in classroom CC-203 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-032",
+      "code": "FAN-CC203-02",
+      "name": "Ceiling Fan (CC-203)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-203",
+      "roomId": "RM-006",
+      "description": "Ceiling Fan installed in classroom CC-203 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-033",
+      "code": "LIGHT-CC203-01",
+      "name": "LED Light (CC-203)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-203",
+      "roomId": "RM-006",
+      "description": "LED Light installed in classroom CC-203 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-034",
+      "code": "LIGHT-CC203-02",
+      "name": "LED Light (CC-203)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-203",
+      "roomId": "RM-006",
+      "description": "LED Light installed in classroom CC-203 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-035",
+      "code": "PROJ-CC203",
+      "name": "Projector (CC-203)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-203",
+      "roomId": "RM-006",
+      "description": "Projector installed in classroom CC-203 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-036",
+      "code": "CHAIR-CC203",
+      "name": "Classroom Chairs (CC-203)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-203",
+      "roomId": "RM-006",
+      "description": "Classroom Chairs installed in classroom CC-203 (Floor 2)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-037",
+      "code": "FAN-CC301-01",
+      "name": "Ceiling Fan (CC-301)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-301",
+      "roomId": "RM-007",
+      "description": "Ceiling Fan installed in classroom CC-301 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-038",
+      "code": "FAN-CC301-02",
+      "name": "Ceiling Fan (CC-301)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-301",
+      "roomId": "RM-007",
+      "description": "Ceiling Fan installed in classroom CC-301 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-039",
+      "code": "LIGHT-CC301-01",
+      "name": "LED Light (CC-301)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-301",
+      "roomId": "RM-007",
+      "description": "LED Light installed in classroom CC-301 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-040",
+      "code": "LIGHT-CC301-02",
+      "name": "LED Light (CC-301)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-301",
+      "roomId": "RM-007",
+      "description": "LED Light installed in classroom CC-301 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-041",
+      "code": "PROJ-CC301",
+      "name": "Projector (CC-301)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-301",
+      "roomId": "RM-007",
+      "description": "Projector installed in classroom CC-301 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-042",
+      "code": "CHAIR-CC301",
+      "name": "Classroom Chairs (CC-301)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-301",
+      "roomId": "RM-007",
+      "description": "Classroom Chairs installed in classroom CC-301 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-043",
+      "code": "FAN-CC302-01",
+      "name": "Ceiling Fan (CC-302)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-302",
+      "roomId": "RM-008",
+      "description": "Ceiling Fan installed in classroom CC-302 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-044",
+      "code": "FAN-CC302-02",
+      "name": "Ceiling Fan (CC-302)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-302",
+      "roomId": "RM-008",
+      "description": "Ceiling Fan installed in classroom CC-302 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-045",
+      "code": "LIGHT-CC302-01",
+      "name": "LED Light (CC-302)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-302",
+      "roomId": "RM-008",
+      "description": "LED Light installed in classroom CC-302 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-046",
+      "code": "LIGHT-CC302-02",
+      "name": "LED Light (CC-302)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-302",
+      "roomId": "RM-008",
+      "description": "LED Light installed in classroom CC-302 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-047",
+      "code": "PROJ-CC302",
+      "name": "Projector (CC-302)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-302",
+      "roomId": "RM-008",
+      "description": "Projector installed in classroom CC-302 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-048",
+      "code": "CHAIR-CC302",
+      "name": "Classroom Chairs (CC-302)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-302",
+      "roomId": "RM-008",
+      "description": "Classroom Chairs installed in classroom CC-302 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-049",
+      "code": "FAN-CC303-01",
+      "name": "Ceiling Fan (CC-303)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-303",
+      "roomId": "RM-009",
+      "description": "Ceiling Fan installed in classroom CC-303 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-050",
+      "code": "FAN-CC303-02",
+      "name": "Ceiling Fan (CC-303)",
+      "category": "Fan",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-303",
+      "roomId": "RM-009",
+      "description": "Ceiling Fan installed in classroom CC-303 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-051",
+      "code": "LIGHT-CC303-01",
+      "name": "LED Light (CC-303)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-303",
+      "roomId": "RM-009",
+      "description": "LED Light installed in classroom CC-303 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-052",
+      "code": "LIGHT-CC303-02",
+      "name": "LED Light (CC-303)",
+      "category": "Light",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-303",
+      "roomId": "RM-009",
+      "description": "LED Light installed in classroom CC-303 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-053",
+      "code": "PROJ-CC303",
+      "name": "Projector (CC-303)",
+      "category": "Projector",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-303",
+      "roomId": "RM-009",
+      "description": "Projector installed in classroom CC-303 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    },
+    {
+      "id": "AST-054",
+      "code": "CHAIR-CC303",
+      "name": "Classroom Chairs (CC-303)",
+      "category": "Chair",
+      "departmentId": "DEP-009",
+      "department": "Facilities",
+      "buildingId": "BLD-001",
+      "building": "CC Block",
+      "room": "CC-303",
+      "roomId": "RM-009",
+      "description": "Classroom Chairs installed in classroom CC-303 (Floor 3)",
+      "status": "ACTIVE",
+      "createdAt": "2026-10-01T09:00:00.000Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "CMP-00001",
+      "assetId": "AST-001",
+      "asset": "Ceiling Fan (CC-101)",
+      "assetCode": "FAN-CC101-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-101",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Ceiling fan in CC-101 is not rotating",
+      "description": "The ceiling fan in CC-101 switches on but the blades do not rotate. The regulator also feels loose.",
+      "priority": "HIGH",
+      "status": "ASSIGNED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00003",
+        "name": "Amit Patel"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-03T10:00:00.000Z",
+      "updatedAt": "2026-09-04T11:00:00.000Z",
+      "comments": [
+        {
+          "id": 1,
+          "author": "Rahul Verma",
+          "role": "MANAGER",
+          "text": "Assigning to Amit, he handles the C Block AV assets.",
+          "at": "2026-09-26T10:40:00"
+        },
+        {
+          "id": 2,
+          "author": "Sneha Iyer",
+          "role": "USER",
+          "text": "Class is at 11 AM today, please prioritise.",
+          "at": "2026-09-25T09:35:00"
+        }
+      ],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-03T10:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-04T11:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Amit Patel."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00002",
+      "assetId": "AST-027",
+      "asset": "LED Light (CC-202)",
+      "assetCode": "LIGHT-CC202-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-202",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Flickering LED light in CC-202",
+      "description": "The tube light near the window in CC-202 flickers continuously during class.",
+      "priority": "MEDIUM",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-05T09:00:00.000Z",
+      "updatedAt": "2026-09-01T09:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-01T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00003",
+      "assetId": "AST-054",
+      "asset": "Classroom Chairs (CC-303)",
+      "assetCode": "CHAIR-CC303",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-303",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Broken chair in CC-303",
+      "description": "Two student chairs in CC-303 have broken legs and are unsafe to use.",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-06T12:00:00.000Z",
+      "updatedAt": "2026-09-01T09:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-01T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00004",
+      "assetId": "AST-007",
+      "asset": "Ceiling Fan (CC-102)",
+      "assetCode": "FAN-CC102-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-102",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-102",
+      "description": "Fan problem reported in classroom CC-102 (Floor 1).",
+      "priority": "MEDIUM",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00005",
+      "assetId": "AST-015",
+      "asset": "LED Light (CC-103)",
+      "assetCode": "LIGHT-CC103-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-103",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Light issue in CC-103",
+      "description": "Light problem reported in classroom CC-103 (Floor 1).",
+      "priority": "MEDIUM",
+      "status": "ASSIGNED",
+      "user": {
+        "id": "USR-00010",
+        "name": "Ananya Das",
+        "email": "ananya.das@campusfix.local",
+        "userType": "STAFF"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Vikram Singh."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00006",
+      "assetId": "AST-023",
+      "asset": "Projector (CC-201)",
+      "assetCode": "PROJ-CC201",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-201",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Projector",
+      "title": "Projector issue in CC-201",
+      "description": "Projector problem reported in classroom CC-201 (Floor 2).",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "user": {
+        "id": "USR-00011",
+        "name": "Imran Khan",
+        "email": "imran.khan@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Imran Khan",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Work started."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00007",
+      "assetId": "AST-036",
+      "asset": "Classroom Chairs (CC-203)",
+      "assetCode": "CHAIR-CC203",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-203",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Chair issue in CC-203",
+      "description": "Chair problem reported in classroom CC-203 (Floor 2).",
+      "priority": "LOW",
+      "status": "RESOLVED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00003",
+        "name": "Amit Patel"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Amit Patel."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Issue fixed and tested."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00008",
+      "assetId": "AST-037",
+      "asset": "Ceiling Fan (CC-301)",
+      "assetCode": "FAN-CC301-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-301",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-301",
+      "description": "Fan problem reported in classroom CC-301 (Floor 3).",
+      "priority": "MEDIUM",
+      "status": "CLOSED",
+      "user": {
+        "id": "USR-00010",
+        "name": "Ananya Das",
+        "email": "ananya.das@campusfix.local",
+        "userType": "STAFF"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Vikram Singh."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Vikram Singh",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Vikram Singh",
+          "note": "Issue fixed and tested."
+        },
+        {
+          "status": "CLOSED",
+          "at": "2026-09-11T11:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Confirmed by reporter."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00009",
+      "assetId": "AST-029",
+      "asset": "Projector (CC-202)",
+      "assetCode": "PROJ-CC202",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-202",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Projector",
+      "title": "Projector lamp in CC-202 is very dim",
+      "description": "The projector image in CC-202 is extremely dim even after the lamp warm-up, making slides unreadable.",
+      "priority": "HIGH",
+      "status": "RESOLVED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Lamp replaced and brightness recalibrated. Output verified from both HDMI inputs.",
+      "createdAt": "2026-09-07T09:00:00.000Z",
+      "updatedAt": "2026-09-10T15:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-07T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-07T14:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Visiting classroom."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T15:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Lamp replaced and tested."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00010",
+      "assetId": "AST-045",
+      "asset": "LED Light (CC-302)",
+      "assetCode": "LIGHT-CC302-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-302",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Light issue in CC-302",
+      "description": "Light problem reported in classroom CC-302 (Floor 3).",
+      "priority": "HIGH",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00011",
+        "name": "Imran Khan",
+        "email": "imran.khan@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Imran Khan",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00011",
+      "assetId": "AST-006",
+      "asset": "Classroom Chairs (CC-101)",
+      "assetCode": "CHAIR-CC101",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-101",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Chair issue in CC-101",
+      "description": "Chair problem reported in classroom CC-101 (Floor 1).",
+      "priority": "LOW",
+      "status": "ASSIGNED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00012",
+      "assetId": "AST-011",
+      "asset": "Projector (CC-102)",
+      "assetCode": "PROJ-CC102",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-102",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Projector",
+      "title": "Projector issue in CC-102",
+      "description": "Projector problem reported in classroom CC-102 (Floor 1).",
+      "priority": "HIGH",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00013",
+      "assetId": "AST-013",
+      "asset": "Ceiling Fan (CC-103)",
+      "assetCode": "FAN-CC103-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-103",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-103",
+      "description": "Fan problem reported in classroom CC-103 (Floor 1).",
+      "priority": "MEDIUM",
+      "status": "IN_PROGRESS",
+      "user": {
+        "id": "USR-00010",
+        "name": "Ananya Das",
+        "email": "ananya.das@campusfix.local",
+        "userType": "STAFF"
+      },
+      "assignedTechnician": {
+        "id": "USR-00003",
+        "name": "Amit Patel"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Amit Patel."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Work started."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00014",
+      "assetId": "AST-021",
+      "asset": "LED Light (CC-201)",
+      "assetCode": "LIGHT-CC201-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-201",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Light issue in CC-201",
+      "description": "Light problem reported in classroom CC-201 (Floor 2).",
+      "priority": "MEDIUM",
+      "status": "RESOLVED",
+      "user": {
+        "id": "USR-00011",
+        "name": "Imran Khan",
+        "email": "imran.khan@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Imran Khan",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Vikram Singh."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Vikram Singh",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Vikram Singh",
+          "note": "Issue fixed and tested."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00015",
+      "assetId": "AST-030",
+      "asset": "Classroom Chairs (CC-202)",
+      "assetCode": "CHAIR-CC202",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-202",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Chair issue in CC-202",
+      "description": "Chair problem reported in classroom CC-202 (Floor 2).",
+      "priority": "LOW",
+      "status": "ASSIGNED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00016",
+      "assetId": "AST-031",
+      "asset": "Ceiling Fan (CC-203)",
+      "assetCode": "FAN-CC203-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-203",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-203",
+      "description": "Fan problem reported in classroom CC-203 (Floor 2).",
+      "priority": "MEDIUM",
+      "status": "CLOSED",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": {
+        "id": "USR-00003",
+        "name": "Amit Patel"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Amit Patel."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Issue fixed and tested."
+        },
+        {
+          "status": "CLOSED",
+          "at": "2026-09-11T11:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Confirmed by reporter."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00017",
+      "assetId": "AST-041",
+      "asset": "Projector (CC-301)",
+      "assetCode": "PROJ-CC301",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-301",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Projector",
+      "title": "Projector issue in CC-301",
+      "description": "Projector problem reported in classroom CC-301 (Floor 3).",
+      "priority": "CRITICAL",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00010",
+        "name": "Ananya Das",
+        "email": "ananya.das@campusfix.local",
+        "userType": "STAFF"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00018",
+      "assetId": "AST-048",
+      "asset": "Classroom Chairs (CC-302)",
+      "assetCode": "CHAIR-CC302",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-302",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Chair issue in CC-302",
+      "description": "Chair problem reported in classroom CC-302 (Floor 3).",
+      "priority": "MEDIUM",
+      "status": "IN_PROGRESS",
+      "user": {
+        "id": "USR-00011",
+        "name": "Imran Khan",
+        "email": "imran.khan@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Imran Khan",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Vikram Singh."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Vikram Singh",
+          "note": "Work started."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00019",
+      "assetId": "AST-049",
+      "asset": "Ceiling Fan (CC-303)",
+      "assetCode": "FAN-CC303-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-303",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-303",
+      "description": "Fan problem reported in classroom CC-303 (Floor 3).",
+      "priority": "HIGH",
+      "status": "RESOLVED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Issue fixed and tested."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00020",
+      "assetId": "AST-003",
+      "asset": "LED Light (CC-101)",
+      "assetCode": "LIGHT-CC101-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-101",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Light issue in CC-101",
+      "description": "Light problem reported in classroom CC-101 (Floor 1).",
+      "priority": "LOW",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00021",
+      "assetId": "AST-012",
+      "asset": "Classroom Chairs (CC-102)",
+      "assetCode": "CHAIR-CC102",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-102",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Chair issue in CC-102",
+      "description": "Chair problem reported in classroom CC-102 (Floor 1).",
+      "priority": "MEDIUM",
+      "status": "CLOSED",
+      "user": {
+        "id": "USR-00010",
+        "name": "Ananya Das",
+        "email": "ananya.das@campusfix.local",
+        "userType": "STAFF"
+      },
+      "assignedTechnician": {
+        "id": "USR-00003",
+        "name": "Amit Patel"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Amit Patel."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Issue fixed and tested."
+        },
+        {
+          "status": "CLOSED",
+          "at": "2026-09-11T11:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Confirmed by reporter."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00022",
+      "assetId": "AST-017",
+      "asset": "Projector (CC-103)",
+      "assetCode": "PROJ-CC103",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-103",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Projector",
+      "title": "Projector issue in CC-103",
+      "description": "Projector problem reported in classroom CC-103 (Floor 1).",
+      "priority": "HIGH",
+      "status": "ASSIGNED",
+      "user": {
+        "id": "USR-00011",
+        "name": "Imran Khan",
+        "email": "imran.khan@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Imran Khan",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Vikram Singh."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00023",
+      "assetId": "AST-019",
+      "asset": "Ceiling Fan (CC-201)",
+      "assetCode": "FAN-CC201-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-201",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-201",
+      "description": "Fan problem reported in classroom CC-201 (Floor 2).",
+      "priority": "MEDIUM",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00024",
+      "assetId": "AST-027",
+      "asset": "LED Light (CC-202)",
+      "assetCode": "LIGHT-CC202-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-202",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Light issue in CC-202",
+      "description": "Light problem reported in classroom CC-202 (Floor 2).",
+      "priority": "HIGH",
+      "status": "IN_PROGRESS",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Work started."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00025",
+      "assetId": "AST-035",
+      "asset": "Projector (CC-203)",
+      "assetCode": "PROJ-CC203",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-203",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Projector",
+      "title": "Projector issue in CC-203",
+      "description": "Projector problem reported in classroom CC-203 (Floor 2).",
+      "priority": "MEDIUM",
+      "status": "RESOLVED",
+      "user": {
+        "id": "USR-00010",
+        "name": "Ananya Das",
+        "email": "ananya.das@campusfix.local",
+        "userType": "STAFF"
+      },
+      "assignedTechnician": {
+        "id": "USR-00003",
+        "name": "Amit Patel"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Ananya Das",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Amit Patel."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Amit Patel",
+          "note": "Issue fixed and tested."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00026",
+      "assetId": "AST-042",
+      "asset": "Classroom Chairs (CC-301)",
+      "assetCode": "CHAIR-CC301",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-301",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Chair",
+      "title": "Chair issue in CC-301",
+      "description": "Chair problem reported in classroom CC-301 (Floor 3).",
+      "priority": "LOW",
+      "status": "ASSIGNED",
+      "user": {
+        "id": "USR-00004",
+        "name": "Sneha Iyer",
+        "email": "student@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": {
+        "id": "USR-00005",
+        "name": "Vikram Singh"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Sneha Iyer",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Vikram Singh."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00027",
+      "assetId": "AST-043",
+      "asset": "Ceiling Fan (CC-302)",
+      "assetCode": "FAN-CC302-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-302",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Fan",
+      "title": "Fan issue in CC-302",
+      "description": "Fan problem reported in classroom CC-302 (Floor 3).",
+      "priority": "MEDIUM",
+      "status": "SUBMITTED",
+      "user": {
+        "id": "USR-00011",
+        "name": "Imran Khan",
+        "email": "imran.khan@campusfix.local",
+        "userType": "STUDENT"
+      },
+      "assignedTechnician": null,
+      "image": null,
+      "repairImage": null,
+      "repairNotes": null,
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Imran Khan",
+          "note": "Complaint submitted."
+        }
+      ]
+    },
+    {
+      "id": "CMP-00028",
+      "assetId": "AST-051",
+      "asset": "LED Light (CC-303)",
+      "assetCode": "LIGHT-CC303-01",
+      "building": "CC Block",
+      "buildingId": "BLD-001",
+      "room": "CC-303",
+      "department": "Facilities",
+      "departmentId": "DEP-009",
+      "category": "Light",
+      "title": "Light issue in CC-303",
+      "description": "Light problem reported in classroom CC-303 (Floor 3).",
+      "priority": "MEDIUM",
+      "status": "CLOSED",
+      "user": {
+        "id": "USR-00008",
+        "name": "Kavya Nair",
+        "email": "kavya.nair@campusfix.local",
+        "userType": "FACULTY"
+      },
+      "assignedTechnician": {
+        "id": "USR-00006",
+        "name": "Neha Gupta"
+      },
+      "image": null,
+      "repairImage": null,
+      "repairNotes": "Repaired and verified in classroom.",
+      "createdAt": "2026-09-08T09:00:00.000Z",
+      "updatedAt": "2026-09-10T16:00:00.000Z",
+      "comments": [],
+      "history": [
+        {
+          "status": "SUBMITTED",
+          "at": "2026-09-08T09:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Complaint submitted."
+        },
+        {
+          "status": "ASSIGNED",
+          "at": "2026-09-08T15:00:00.000Z",
+          "by": "Rahul Verma",
+          "note": "Assigned to Neha Gupta."
+        },
+        {
+          "status": "IN_PROGRESS",
+          "at": "2026-09-09T10:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Work started."
+        },
+        {
+          "status": "RESOLVED",
+          "at": "2026-09-10T16:00:00.000Z",
+          "by": "Neha Gupta",
+          "note": "Issue fixed and tested."
+        },
+        {
+          "status": "CLOSED",
+          "at": "2026-09-11T11:00:00.000Z",
+          "by": "Kavya Nair",
+          "note": "Confirmed by reporter."
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NTF-001",
+      "type": "complaint",
+      "title": "New complaint in CC-101",
+      "message": "Fan issue reported by Sneha Iyer",
+      "time": "2m ago",
+      "read": false,
+      "link": "/manager/complaints/CMP-00001",
+      "roles": [
+        "MANAGER",
+        "ADMIN"
+      ]
+    },
+    {
+      "id": "NTF-002",
+      "type": "assignment",
+      "title": "CMP-00001 assigned to you",
+      "message": "Ceiling fan issue in CC-101 (Floor 1)",
+      "time": "1h ago",
+      "read": false,
+      "link": "/technician/complaints/CMP-00001",
+      "roles": [
+        "TECHNICIAN"
+      ]
+    },
+    {
+      "id": "NTF-003",
+      "type": "status",
+      "title": "CMP-00009 marked resolved",
+      "message": "Projector lamp replaced in CC-202",
+      "time": "3h ago",
+      "read": false,
+      "link": "/user/complaints/CMP-00009",
+      "roles": [
+        "USER"
+      ]
+    },
+    {
+      "id": "NTF-004",
+      "type": "complaint",
+      "title": "New complaint in CC-301",
+      "message": "Projector problem reported (CRITICAL)",
+      "time": "5h ago",
+      "read": false,
+      "link": "/manager/complaints/CMP-00017",
+      "roles": [
+        "MANAGER",
+        "ADMIN"
+      ]
+    },
+    {
+      "id": "NTF-005",
+      "type": "system",
+      "title": "Monthly maintenance due",
+      "message": "CC Block floor 2 inspection scheduled",
+      "time": "1d ago",
+      "read": true,
+      "link": "/manager/complaints",
+      "roles": [
+        "MANAGER",
+        "ADMIN"
+      ]
+    },
+    {
+      "id": "NTF-006",
+      "type": "complaint",
+      "title": "Chair repaired in CC-103",
+      "message": "Damaged chair replaced",
+      "time": "1d ago",
+      "read": true,
+      "link": "/technician/complaints",
+      "roles": [
+        "TECHNICIAN"
+      ]
+    },
+    {
+      "id": "NTF-007",
+      "type": "status",
+      "title": "CMP-00019 resolved",
+      "message": "Fan repaired in CC-303",
+      "time": "2d ago",
+      "read": true,
+      "link": "/user/complaints/CMP-00019",
+      "roles": [
+        "USER"
+      ]
+    },
+    {
+      "id": "NTF-008",
+      "type": "system",
+      "title": "QR codes regenerated",
+      "message": "All 9 classroom QR codes are current",
+      "time": "2d ago",
+      "read": true,
+      "link": "/admin/qr",
+      "roles": [
+        "ADMIN"
+      ]
+    }
+  ]
+}

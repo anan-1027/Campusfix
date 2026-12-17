@@ -1,0 +1,220 @@
+{
+  "results": [
+    {
+      "ok": true,
+      "route": "/login",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "/register",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "/forgot-password",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "/reset-password",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "/definitely-not-a-page",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "/admin/dashboard (no auth → login)",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /user/dashboard",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /user/complaints",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /user/complaints/new",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /user/complaints/CMP-00001",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /user/complaints/CMP-00003",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /user/scan-qr",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "student: /profile",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "manager: /manager/dashboard",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "manager: /manager/complaints",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "manager: /manager/complaints/CMP-00001",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "manager: /profile",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "technician: /technician/dashboard",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "technician: /technician/complaints",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "technician: /technician/complaints/CMP-00002",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "technician: /profile",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/dashboard",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/users",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/departments",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/buildings",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/rooms",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/assets",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/assets/AST-001",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /admin/qr",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "admin: /profile",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "QR deep-link (no auth) → login",
+      "detail": "http://localhost:5173/login"
+    },
+    {
+      "ok": true,
+      "route": "QR pre-fill: room=CC-101 -> CC Block / CC-101 / Fan",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Create complaint via form",
+      "detail": "created CMP-00029"
+    },
+    {
+      "ok": true,
+      "route": "Demo login button → manager dashboard",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Manager: assign modal opens",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Manager: technician assigned",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Technician: repair form visible",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Technician: status update saved",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "User: resolution confirmation prompt shown (CMP-00009)",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "User: confirm resolution → closed",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Admin: add-user modal opens",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Mobile: hamburger menu visible",
+      "detail": ""
+    },
+    {
+      "ok": true,
+      "route": "Mobile: sidebar drawer opens",
+      "detail": ""
+    }
+  ],
+  "consoleErrors": []
+}
